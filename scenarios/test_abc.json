@@ -1,0 +1,22 @@
+{
+  "graine": 7,
+  "duree": 6,
+  "probabilite": 1.0,
+  "postes": [
+    "A",
+    "B",
+    "C"
+  ],
+  "liens": [
+    [
+      "A",
+      "B"
+    ],
+    [
+      "B",
+      "C"
+    ]
+  ],
+  "patient_zero": "A",
+  "service": "B"
+}
