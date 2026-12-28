@@ -5,7 +5,6 @@ __pycache__/
 demo/
 *.mp4
 .venv/
-__pycache__/
 journal*.json
 scenario_6min.md
 .vscode/
