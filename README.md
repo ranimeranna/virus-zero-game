@@ -10,11 +10,14 @@ Projet réalisé en binôme par **Asma et Ranim**.
 
 - faire évoluer un parc de postes reliés par un graphe ;
 - isoler ou restaurer un poste à un tour choisi ;
-- comparer deux décisions dans un duel ;
+- comparer deux décisions dans un duel, avec la même graine ;
 - mesurer la disponibilité du service, les postes touchés et les postes isolés ;
 - consulter, exporter et rejouer le journal d'une partie ;
-- vérifier la parité entre le moteur Python et le moteur JavaScript ;
-- charger, importer ou modifier un scénario fictif.
+- charger, importer ou modifier un scénario fictif ;
+- jouer en mode Brouillard, qui cache les infections récentes.
+
+Les décisions sont comparées d'abord sur la disponibilité du service, puis sur le
+nombre de postes touchés. En cas d'égalité, on compte les postes restés isolés.
 
 ## Installation et lancement
 
@@ -32,7 +35,7 @@ python -m tests.test_moteur
 python -m tests.test_parite
 ```
 
-Le test de parité nécessite Node.js.
+Le test de parité compare les moteurs Python et JavaScript. Il nécessite Node.js.
 
 ## Organisation des dossiers
 
@@ -47,8 +50,9 @@ Le test de parité nécessite Node.js.
 | `.streamlit/` | Configuration Streamlit |
 | `requirements.txt` | Dépendances Python |
 
-Les scénarios `entreprise.json` et `hopital.json` sont les deux scénarios de démonstration.
-`test_abc.json` est le cas de vérification et `universite.json` est le scénario de défi.
+Les scénarios `entreprise.json` et `hopital.json` sont les deux scénarios de
+démonstration. `test_abc.json` est le cas de vérification et `universite.json`
+est le scénario de défi.
 
 ## Documentation
 
