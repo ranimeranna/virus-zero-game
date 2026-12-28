@@ -1,0 +1,12 @@
+{
+  "entreprise": "Clinique Les Oliviers",
+  "graine": 11,
+  "duree": 8,
+  "probabilite": 1.0,
+  "detection": 2,
+  "postes": ["ACC", "SEC", "WIFI", "SRV", "LAB", "RAD", "BLOC"],
+  "employes": {"ACC": "Accueil", "SEC": "Secrétariat", "WIFI": "Borne Wi-Fi", "SRV": "Dossiers patients", "LAB": "Laboratoire", "RAD": "Radiologie", "BLOC": "Bloc"},
+  "liens": [["ACC","SEC"], ["ACC","WIFI"], ["SEC","SRV"], ["WIFI","SRV"], ["SRV","LAB"], ["SRV","RAD"], ["SRV","BLOC"]],
+  "patient_zero": "ACC",
+  "service": "SRV"
+}

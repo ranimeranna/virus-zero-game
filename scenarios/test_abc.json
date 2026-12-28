@@ -1,22 +1,12 @@
 {
+  "entreprise": "Cas de vérification A-B-C",
   "graine": 7,
   "duree": 6,
   "probabilite": 1.0,
-  "postes": [
-    "A",
-    "B",
-    "C"
-  ],
-  "liens": [
-    [
-      "A",
-      "B"
-    ],
-    [
-      "B",
-      "C"
-    ]
-  ],
+  "detection": 1,
+  "postes": ["A", "B", "C"],
+  "employes": {"A": "Sami", "B": "Serveur", "C": "Lina"},
+  "liens": [["A","B"], ["B","C"]],
   "patient_zero": "A",
   "service": "B"
 }

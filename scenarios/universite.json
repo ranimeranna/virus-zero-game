@@ -1,0 +1,12 @@
+{
+  "entreprise": "Université - Réseau des examens",
+  "postes": ["PC-EXT", "ACC", "WIFI", "VPN", "CORE", "SRV", "LAB", "ADM", "ARCH"],
+  "employes": {"PC-EXT": "Poste externe", "ACC": "Accueil", "WIFI": "Borne Wi-Fi", "VPN": "Accès distant", "CORE": "Cœur réseau", "SRV": "Serveur examens", "LAB": "Laboratoire", "ADM": "Administration", "ARCH": "Archives"},
+  "liens": [["PC-EXT", "ACC"], ["PC-EXT", "WIFI"], ["PC-EXT", "VPN"], ["ACC", "CORE"], ["WIFI", "CORE"], ["VPN", "CORE"], ["CORE", "SRV"], ["SRV", "LAB"], ["SRV", "ADM"], ["SRV", "ARCH"]],
+  "patient_zero": "PC-EXT",
+  "service": "SRV",
+  "probabilite": 1.0,
+  "duree": 8,
+  "detection": 2,
+  "graine": 42
+}

@@ -1,6 +1,9 @@
 [theme]
 base="dark"
-primaryColor="#00e5a0"
-backgroundColor="#0b1020"
-secondaryBackgroundColor="#151d36"
-textColor="#e8f0ff"
+primaryColor="#ffd23f"
+backgroundColor="#140c3d"
+secondaryBackgroundColor="#1e1452"
+textColor="#fff7e8"
+
+[browser]
+gatherUsageStats=false

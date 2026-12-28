@@ -1,55 +1,12 @@
 {
+  "entreprise": "NovaTech",
   "graine": 2048,
-  "duree": 12,
+  "duree": 10,
   "probabilite": 0.6,
-  "postes": [
-    "A",
-    "B",
-    "C",
-    "D",
-    "E",
-    "F",
-    "G",
-    "H"
-  ],
-  "liens": [
-    [
-      "A",
-      "B"
-    ],
-    [
-      "B",
-      "C"
-    ],
-    [
-      "C",
-      "D"
-    ],
-    [
-      "D",
-      "H"
-    ],
-    [
-      "C",
-      "E"
-    ],
-    [
-      "E",
-      "F"
-    ],
-    [
-      "B",
-      "F"
-    ],
-    [
-      "F",
-      "G"
-    ],
-    [
-      "A",
-      "G"
-    ]
-  ],
+  "detection": 1,
+  "postes": ["A", "B", "C", "D", "E", "F", "G", "H"],
+  "employes": {"A": "Sami", "B": "Amel", "C": "Serveur ventes", "D": "Lina", "E": "Youssef", "F": "Nour", "G": "Karim", "H": "Ines"},
+  "liens": [["A","B"], ["B","C"], ["C","D"], ["D","H"], ["C","E"], ["E","F"], ["B","F"], ["F","G"], ["A","G"]],
   "patient_zero": "A",
   "service": "C"
 }

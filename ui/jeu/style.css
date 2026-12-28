@@ -1,0 +1,68 @@
+:root { --nuit:#1e1452; --fond:#140c3d; --rose:#ff4d8d; --menthe:#3df2c9; --soleil:#ffd23f; --creme:#fff7e8; --violet:#7b5cff; }
+* { box-sizing: border-box; }
+body { margin:0; background:transparent; color:var(--creme); font:500 16px/1.45 Nunito, sans-serif; }
+h1, h2, .gros, .stat b { font-family:'Lilita One', sans-serif; font-weight:400; }
+canvas { display:block; width:100%; aspect-ratio:1000/620; }
+.scene, .affiche { position:relative; overflow:hidden; border-radius:22px; border:3px solid var(--violet);
+  background:radial-gradient(circle at 50% 45%, #3a2496 0, var(--nuit) 55%, var(--fond) 100%); }
+.scene::before, .affiche::before { content:""; position:absolute; inset:-60px; opacity:.16; animation:defile 8s linear infinite;
+  background-image:linear-gradient(var(--violet) 2px, transparent 2px), linear-gradient(90deg, var(--violet) 2px, transparent 2px); background-size:52px 52px; }
+@keyframes defile { to { transform:translate(52px, 52px); } }
+.scene canvas, .affiche canvas { position:relative; }
+.alerte { animation:secoue .2s 6; border-color:var(--rose); box-shadow:0 0 45px var(--rose); }
+.alerte::after { content:"Alerte virus !"; position:absolute; inset:0; display:grid; place-items:center; font:clamp(36px,9vw,92px) 'Lilita One', sans-serif;
+  color:var(--creme); text-shadow:4px 0 var(--rose), -4px 0 var(--menthe); background:#ff4d8d33; }
+@keyframes secoue { 25% { translate:-7px 3px; } 75% { translate:7px -3px; } }
+.affiche h1 { position:absolute; inset:5% 0 auto; margin:0; text-align:center; font-size:clamp(40px, 11vw, 112px); line-height:1; white-space:nowrap; }
+.affiche h1 span { display:inline-block; text-shadow:0 6px 0 var(--rose), 0 11px 0 var(--violet), 0 0 40px #7b5cffaa; animation:saute .9s cubic-bezier(.2,1.8,.4,1) both, vague 3s 1.2s ease-in-out infinite; }
+@keyframes saute { from { transform:translateY(-130px) rotate(-25deg); opacity:0; } }
+@keyframes vague { 10% { translate:0 -10px; } 20% { translate:0 0; } }
+.affiche p { position:absolute; inset:32% 8% auto; text-align:center; margin:0; font-weight:800; font-size:clamp(13px,2.3vw,22px); }
+.hud { display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin-bottom:10px; }
+.stat { background:var(--nuit); border-radius:14px; padding:4px 16px; border:2px solid var(--violet); }
+.stat b { font-size:22px; margin-left:6px; }
+.stat.ok { border-color:var(--menthe); } .stat.ok b { color:var(--menthe); }
+.stat.danger { border-color:var(--rose); } .stat.danger b { color:var(--rose); }
+.frise { display:flex; gap:4px; flex:1; min-width:160px; }
+.frise i { flex:1; height:14px; border-radius:7px; background:#ffffff22; }
+.frise i.v { background:var(--menthe); } .frise i.r { background:var(--rose); } .frise i.ici { background:var(--soleil); animation:bat .7s infinite alternate; }
+@keyframes bat { to { opacity:.35; } }
+.bulle { position:absolute; left:14px; top:14px; max-width:60%; padding:8px 16px; border-radius:18px 18px 18px 4px; background:var(--creme); color:var(--nuit); font-weight:800; opacity:0; pointer-events:none; }
+.bulle.on { animation:bulle 2.4s forwards; }
+@keyframes bulle { 0% { opacity:0; transform:scale(.3); } 12%, 80% { opacity:1; transform:scale(1); } 100% { opacity:0; } }
+.voile { position:absolute; inset:0; display:none; place-items:center; background:#140c3dd9; padding:12px; overflow:auto; }
+.voile.on { display:grid; }
+.boite { width:min(470px, 100%); text-align:center; background:var(--creme); color:var(--nuit); border-radius:26px; padding:16px 22px; animation:pop .5s cubic-bezier(.2,1.7,.4,1); }
+.boite h2 { margin:2px 0 8px; font-size:30px; } .boite p { margin:8px 0; }
+@keyframes pop { from { transform:scale(.2) rotate(-10deg); } }
+.regles { list-style:none; padding:0; margin:0 0 12px; text-align:left; font-size:15px; }
+.regles li { display:flex; gap:10px; margin:7px 0; }
+.ic { flex:none; width:22px; height:22px; border-radius:7px; background:var(--menthe); } .ic.res { background:var(--violet); border-radius:50%; } .ic.svc { background:var(--soleil); transform:rotate(45deg) scale(.8); }
+.etoiles span { font-size:56px; color:#d9d2ee; display:inline-block; } .etoiles span.on { color:#ffb800; animation:pop .6s cubic-bezier(.2,2,.4,1) both; }
+button { font:800 15px Nunito, sans-serif; cursor:pointer; border:0; border-radius:14px; padding:10px 18px; }
+button:focus-visible { outline:3px solid var(--creme); outline-offset:2px; }
+button:disabled { opacity:.45; cursor:default; }
+.gros { font:400 20px 'Lilita One', sans-serif; background:var(--soleil); color:var(--nuit); box-shadow:0 5px 0 #c79300; }
+.gros:active:not(:disabled) { transform:translateY(4px); box-shadow:0 1px 0 #c79300; }
+.appat { background:var(--rose); color:#fff; box-shadow:0 5px 0 #b51e58; animation:bat .5s infinite alternate; }
+.second { background:var(--nuit); color:var(--creme); border:2px solid var(--violet); }
+.consigne { margin:12px 0; padding:10px 16px; border-radius:14px; background:var(--nuit); min-height:44px; }
+.consigne strong { color:var(--soleil); }
+.postes { display:grid; grid-template-columns:repeat(auto-fill, minmax(112px, 1fr)); gap:8px; margin-bottom:10px; }
+.postes button { display:flex; flex-direction:column; background:var(--nuit); color:var(--creme); border:2px solid var(--violet); padding:6px 10px; }
+.postes button span { font-weight:500; font-size:13px; color:var(--menthe); }
+.postes button.infecte { border-color:var(--rose); background:#4a1248; }
+.postes button.isole { border-color:var(--menthe); background:#123c55; }
+.commandes { display:flex; flex-wrap:wrap; gap:12px; justify-content:center; margin:14px 0 10px; }
+.partie { max-width:760px; margin:0 auto; }
+.fil { list-style:none; margin:0; padding:0; max-height:170px; overflow:auto; }
+.fil li { padding:5px 12px; margin:4px 0; border-radius:10px; background:#1e1452; border-left:6px solid var(--violet); }
+.fil li.mal { border-left-color:var(--rose); } .fil li.bien { border-left-color:var(--menthe); }
+.fil small { opacity:.75; }
+.court { height:120px; font-size:14px; margin-top:8px; }
+.duel { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+.camp header { display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; }
+.camp h2, .camp p { margin:4px 0; } .camp .frise { margin-top:8px; }
+@media (max-width:700px) { .duel { grid-template-columns:1fr; } }
+@media (max-width:600px) { .partie .scene { display:grid; align-content:center; min-height:490px; } .regles { font-size:14px; } .boite h2 { font-size:24px; } }
+@media (prefers-reduced-motion: reduce) { *, *::before { animation:none !important; } }
